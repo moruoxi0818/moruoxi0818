@@ -1,7 +1,7 @@
 <!-- 🌸 二次元 × 徽章墙 个人主页 | 风格参考 awesome-github-profile-readme (Anime + Badges) -->
 
 <p align="center">
-  <img src="./assets/banner.jpg" alt="moruoxi anime banner" width="100%" />
+  <img src="./assets/banner-xidian.jpg" alt="moruoxi xidian-themed anime banner" width="100%" />
 </p>
 
 <p align="center">
