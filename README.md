@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/moruoxi0818"><img src="https://komarev.com/ghpvc/?username=moruoxi0818&label=%E4%B8%BB%E9%A1%B5%E8%AE%BF%E5%AE%A2&color=FF69B4&style=for-the-badge" alt="visitors" /></a>
+  <a href="https://github.com/moruoxi0818"><img src="https://komarev.com/ghpvc/?username=moruoxi0818&label=PROFILE%20VIEWS&color=FF69B4&style=for-the-badge" alt="profile views" /></a>
   <a href="https://github.com/moruoxi0818?tab=followers"><img src="https://img.shields.io/github/followers/moruoxi0818?style=for-the-badge&color=C084FC&labelColor=7A4A64&label=%E5%85%B3%E6%B3%A8%E8%80%85" alt="followers" /></a>
 </p>
 
